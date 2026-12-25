@@ -49,10 +49,11 @@
       "Small dreams"
     ],
     "before_body": [
-      "Before 7 October 2023, our family lived a simple, stable life, full of activity, hope and ambition. My father was a trader who did everything he could to give the family a decent life. I worked as a carpenter, and my brother worked in law. Our dreams were small, but they meant a great deal to us: a home that brought us together, work that met our needs, and a future we hoped would be better.",
-      "We weren't wealthy, but we had safety and stability. Simple as it was, life gave us many beautiful moments."
+      "Before 7 October 2023, we lived a simple, settled life. My father was a trader, and he did everything he could to give us a decent life. I was a carpenter. My brother worked in law.",
+      "Our dreams were small, but they meant a great deal to us: a home that kept us together, work that covered our needs, and a better future.",
+      "We were never rich. But we were safe, and that simple life gave us many beautiful moments."
     ],
-    "war_title": "Then everything changed",
+    "war_title": "Then the war came",
     "war_words": [
       "War",
       "Displacement",
@@ -61,10 +62,9 @@
       "Rising costs"
     ],
     "war_body": [
-      "But the war changed everything.",
-      "We lost our home and our livelihood, and the life we knew fell apart. We began moving from place to place in search of safety, facing a harsh reality we had never imagined.",
-      "We stopped thinking about building a future or improving our lives. Now we struggle for food, water and bread. Sometimes we go out in the early morning to look for a loaf of bread, and spend long hours trying to secure the family's most basic needs.",
-      "We are living in conditions beyond what we can bear, with no home to shelter us, no steady work and no income to rely on. Even the place where we live today doesn't give us the stability we need, as rent, living costs and daily needs keep growing."
+      "We lost our home. We lost our livelihood. The life we knew fell apart, and we began moving from place to place in search of safety.",
+      "We used to think about the future. Now we think about bread. Sometimes we leave early in the morning to look for a loaf, and spend long hours trying to find the simplest things a family needs.",
+      "We have no home of our own, no steady work and no income to rely on. Even the place where we live today gives us no stability: there is rent to pay, and the cost of living keeps rising."
     ],
     "father_title": "Our father",
     "father_words": [
@@ -74,10 +74,10 @@
       "Care"
     ],
     "father_body": [
-      "One of the most painful parts of this journey is seeing my father, who spent years of his life working hard for his family, now in need of care and treatment himself.",
-      "My father was always thinking about his children's future. He carried the family's worries in his heart and felt responsible for everyone. As the emotional and financial pressure built up, and after all the hardship we had been through, his health declined and he had a stroke caused by bleeding in the brain.",
-      "He now has difficulty speaking and weakness on one side of his body. He needs medical follow-up, regular treatment and rehabilitation.",
-      "Our father was a support to all of us. Seeing him in need of care and help is a pain that words can't describe. Harder still, we don't have the money for all the treatment, care and medical follow-up he needs."
+      "My father spent years of his life working hard for his family. One of the most painful things for us is that he is now the one who needs care.",
+      "He was always thinking about his children's future. He carried our worries in his heart and felt responsible for every one of us. As the pressure and the hardship built up, his health declined, and he had a stroke caused by bleeding in the brain.",
+      "Today he has difficulty speaking, and one side of his body is weak. He needs regular treatment, medical follow-up and rehabilitation.",
+      "He was the one we all leaned on. Now he needs to lean on us, and we can't afford all the treatment and care he needs. No words can describe that pain."
     ],
     "hope_title": "What we hope for",
     "hope_words": [
@@ -88,14 +88,13 @@
       "Work"
     ],
     "hope_body": [
-      "We aren't asking for luxury, only a chance to live with dignity.",
-      "We have lost so much in this war: our home, our jobs, our income and the stability we once had. Meeting our basic needs has become a daily burden that we struggle to carry.",
-      "Today we need real human support to help us get through this, provide for the family's basic needs, contribute to the cost of my father's treatment and care, and regain part of the decent life we lost.",
-      "We aren't looking for a life of comfort, and we aren't asking for the impossible. All we wish for is to secure food, water and a home, for our father to receive the treatment and care he deserves, and to be able to work and rely on ourselves again."
+      "We don't ask for luxury, only a chance to live with dignity.",
+      "For us, that means food, water and a home. It means our father getting the treatment he deserves. And it means working again, so that we can rely on ourselves.",
+      "We can't get there alone. Your support would help us meet our family's basic needs, pay towards our father's care, and regain part of the life we lost."
     ],
     "cta_desc": "From the bottom of our hearts, thank you to everyone who reads our story, everyone who shares it, and everyone who can help change our family's life for the better.",
-    "intro": "This is the story of a Palestinian family worn down by war and stripped of life's most basic needs, but still holding on to hope.",
-    "message_title": "Our message to anyone who can lend a hand",
+    "intro": "We had a home, work and small dreams. Now we go out in the morning to look for bread. This is our story, and we are still holding on to hope.",
+    "message_title": "To anyone who can help",
     "message_words": [
       "Hope",
       "Compassion",
@@ -103,9 +102,9 @@
       "Humanity"
     ],
     "message_body": [
-      "Behind every family harmed by war is a story of pain, and behind every request for help is a family trying to hold on to the hope it has left.",
-      "We hope our story reaches compassionate hearts, humanitarian organisations, charities and anyone able to help us, and that we find people who will stand beside us through this ordeal.",
-      "A small act of help from one of you might ease our father's pain, meet our family's needs, or bring hope back to hearts worn out by war."
+      "Behind every request for help is a family trying to hold on to the hope it has left. We are one of those families.",
+      "We hope our story reaches kind hearts, charities and humanitarian organisations, and that we find people who will stand beside us.",
+      "Even a small act of help could ease our father's pain, meet one of our family's needs, or bring hope back to hearts worn out by war."
     ]
   },
   "donate": {
