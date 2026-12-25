@@ -122,11 +122,11 @@ const HeroSection = () => {
         <MdChevronRight className="h-6 w-6 rtl:rotate-180" />
       </button>
 
-      <p className="absolute bottom-4 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap text-sm leading-5 text-white/90">
+      <p className="absolute bottom-3 left-1/2 z-20 w-[calc(100%-9.5rem)] -translate-x-1/2 text-balance text-center text-sm font-medium leading-5 text-white sm:bottom-4">
         {t("hero.photo_caption")}
       </p>
 
-      <div className="absolute bottom-12 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2">
+      <div className="absolute bottom-16 left-1/2 sm:bottom-12 z-20 flex -translate-x-1/2 items-center gap-2">
         {SLIDES.map((s, i) => (
           <button
             key={s.src}
