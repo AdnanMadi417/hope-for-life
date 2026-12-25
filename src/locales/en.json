@@ -20,7 +20,8 @@
     "slide_girl_barrel_alt": "A young girl standing beside a tall water barrel",
     "slide_boy_cart_alt": "A boy standing by a cart loaded with water containers",
     "slide_children_alt": "Children gathered around water containers and washing between shelters",
-    "slide_shelter_alt": "A small wooden shelter with a Palestinian flag flying above it"
+    "slide_shelter_alt": "A small wooden shelter with a Palestinian flag flying above it",
+    "photo_caption": "Photos show life in Gaza"
   },
   "common": {
     "main_navigation": "Main navigation",
@@ -125,5 +126,10 @@
     "body": "You may have mistyped the address, or the page may have moved.",
     "home": "Back to home",
     "title": "Sorry, we can’t find that page"
+  },
+  "banner": {
+    "title": "From a family full of life and hope to a family fighting to survive",
+    "read": "Read our story",
+    "play": "Play video"
   }
 }
