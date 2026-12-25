@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "about": "Our story",
+    "donate": "Help us",
+    "language": "Language",
+    "needs": "What we need"
+  },
+  "hero": {
+    "carousel_label": "Photos",
+    "tagline": "A Palestinian family in Gaza",
+    "title": "Holding on to hope",
+    "subtitle_line1": "The war took our home, our work and our safety.",
+    "subtitle_line2": "Today we struggle for bread, shelter and our father's treatment.",
+    "cta": "Help our family",
+    "quote": "We don't ask for luxury, only a chance to live with dignity.",
+    "prev_slide": "Previous slide",
+    "next_slide": "Next slide",
+    "go_to_slide": "Go to slide {{n}}",
+    "slide_girl_smiling_alt": "A smiling girl in a pink T-shirt crouching beside a large metal drum",
+    "slide_girl_barrel_alt": "A young girl standing beside a tall water barrel",
+    "slide_boy_cart_alt": "A boy standing by a cart loaded with water containers",
+    "slide_children_alt": "Children gathered around water containers and washing between shelters",
+    "slide_shelter_alt": "A small wooden shelter with a Palestinian flag flying above it"
+  },
+  "common": {
+    "main_navigation": "Main navigation",
+    "toggle_menu": "Toggle menu",
+    "mobile_navigation": "Mobile navigation"
+  },
+  "home": {
+    "needs_title": "What we need now",
+    "need_food": "Food and water",
+    "need_food_body": "Bread, drinking water and daily essentials.",
+    "need_shelter": "Shelter",
+    "need_shelter_body": "Rent and a stable place to live.",
+    "need_treatment": "Our father's treatment",
+    "need_treatment_body": "Medicine, medical follow-up and rehabilitation after a stroke.",
+    "need_work": "A way back to work",
+    "need_work_body": "The chance to rely on ourselves again."
+  },
+  "about": {
+    "hero_title": "Our story",
+    "before_title": "Before the war",
+    "before_words": [
+      "Family",
+      "Work",
+      "Stability",
+      "Ambition",
+      "Small dreams"
+    ],
+    "before_body": [
+      "Before 7 October 2023, our family lived a simple, stable life, full of activity, hope and ambition. My father was a trader who did everything he could to give the family a decent life. I worked as a carpenter, and my brother worked in law. Our dreams were small, but they meant a great deal to us: a home that brought us together, work that met our needs, and a future we hoped would be better.",
+      "We weren't wealthy, but we had safety and stability. Simple as it was, life gave us many beautiful moments."
+    ],
+    "war_title": "Then everything changed",
+    "war_words": [
+      "War",
+      "Displacement",
+      "Loss",
+      "Hunger",
+      "Rising costs"
+    ],
+    "war_body": [
+      "But the war changed everything.",
+      "We lost our home and our livelihood, and the life we knew fell apart. We began moving from place to place in search of safety, facing a harsh reality we had never imagined.",
+      "We stopped thinking about building a future or improving our lives. Now we struggle for food, water and bread. Sometimes we go out in the early morning to look for a loaf of bread, and spend long hours trying to secure the family's most basic needs.",
+      "We are living in conditions beyond what we can bear, with no home to shelter us, no steady work and no income to rely on. Even the place where we live today doesn't give us the stability we need, as rent, living costs and daily needs keep growing."
+    ],
+    "father_title": "Our father",
+    "father_words": [
+      "Stroke",
+      "Treatment",
+      "Rehabilitation",
+      "Care"
+    ],
+    "father_body": [
+      "One of the most painful parts of this journey is seeing my father, who spent years of his life working hard for his family, now in need of care and treatment himself.",
+      "My father was always thinking about his children's future. He carried the family's worries in his heart and felt responsible for everyone. As the emotional and financial pressure built up, and after all the hardship we had been through, his health declined and he had a stroke caused by bleeding in the brain.",
+      "He now has difficulty speaking and weakness on one side of his body. He needs medical follow-up, regular treatment and rehabilitation.",
+      "Our father was a support to all of us. Seeing him in need of care and help is a pain that words can't describe. Harder still, we don't have the money for all the treatment, care and medical follow-up he needs."
+    ],
+    "hope_title": "What we hope for",
+    "hope_words": [
+      "Dignity",
+      "Food",
+      "Shelter",
+      "Treatment",
+      "Work"
+    ],
+    "hope_body": [
+      "We aren't asking for luxury, only a chance to live with dignity.",
+      "We have lost so much in this war: our home, our jobs, our income and the stability we once had. Meeting our basic needs has become a daily burden that we struggle to carry.",
+      "Today we need real human support to help us get through this, provide for the family's basic needs, contribute to the cost of my father's treatment and care, and regain part of the decent life we lost.",
+      "We aren't looking for a life of comfort, and we aren't asking for the impossible. All we wish for is to secure food, water and a home, for our father to receive the treatment and care he deserves, and to be able to work and rely on ourselves again."
+    ],
+    "cta_desc": "From the bottom of our hearts, thank you to everyone who reads our story, everyone who shares it, and everyone who can help change our family's life for the better.",
+    "intro": "This is the story of a Palestinian family worn down by war and stripped of life's most basic needs, but still holding on to hope.",
+    "message_title": "Our message to anyone who can lend a hand",
+    "message_words": [
+      "Hope",
+      "Compassion",
+      "Support",
+      "Humanity"
+    ],
+    "message_body": [
+      "Behind every family harmed by war is a story of pain, and behind every request for help is a family trying to hold on to the hope it has left.",
+      "We hope our story reaches compassionate hearts, humanitarian organisations, charities and anyone able to help us, and that we find people who will stand beside us through this ordeal.",
+      "A small act of help from one of you might ease our father's pain, meet our family's needs, or bring hope back to hearts worn out by war."
+    ]
+  },
+  "donate": {
+    "title": "How to help",
+    "body": "Message our family in Gaza directly on WhatsApp or by email. We'll answer your questions and tell you how help can reach us.",
+    "whatsapp": "WhatsApp",
+    "message": "Hello, I read your family's story on Hope for Life and would like to help.",
+    "safety": "These are our only contact details. Please don't send money to anyone else who claims to be collecting for us.",
+    "qr_title": "Let's chat on WhatsApp!",
+    "qr_hint": "Scan with your phone's camera to open the chat.",
+    "qr_alt": "QR code that opens a WhatsApp chat with our family"
+  },
+  "meta": {
+    "title": "Hope for Life | A family in Gaza holding on to hope",
+    "description": "A Palestinian family in Gaza lost its home and work in the war. Help with food, shelter and our father's treatment."
+  },
+  "notFound": {
+    "body": "You may have mistyped the address, or the page may have moved.",
+    "home": "Back to home",
+    "title": "Sorry, we can’t find that page"
+  }
+}

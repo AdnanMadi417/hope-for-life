@@ -1,0 +1,70 @@
+/* Montserrat (Latin), Tajawal (Arabic), Caveat (handwritten quote) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Tajawal:wght@400;500;700&family=Caveat:wght@500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Brand colours (Tailwind reads these; see tailwind.config.js) ── */
+:root {
+	--brand-50: 238 243 240; /* #EEF3F0 */
+	--brand-100: 218 230 223; /* #DAE6DF */
+	--brand-200: 177 202 187; /* #B1CABB */
+	--brand-300: 133 172 149; /* #85AC95 */
+	--brand-400: 79 136 102; /* #4F8866 */
+	--brand-500: 11 90 43; /* #0B5A2B */
+	--brand-600: 9 74 35; /* #094A23 */
+	--brand-700: 7 58 28; /* #073A1C */
+	--brand-800: 5 43 21; /* #052B15 */
+	--brand-900: 3 32 15; /* #03200F */
+	--ink-50: 246 248 246; /* #F6F8F6 */
+	--ink-100: 236 240 237; /* #ECF0ED */
+	--ink-200: 220 227 222; /* #DCE3DE */
+	--ink-300: 185 194 188; /* #B9C2BC */
+	--ink-400: 140 149 143; /* #8C958F */
+	--ink-500: 102 111 105; /* #666F69 */
+	--ink-600: 92 102 96; /* #5C6660 */
+	--ink-700: 62 69 65; /* #3E4541 */
+	--ink-800: 38 42 40; /* #262A28 */
+	--ink-900: 18 18 18; /* #121212 */
+}
+
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+		font-family: 'Montserrat', 'Tajawal', 'Segoe UI', system-ui, sans-serif !important;
+		font-feature-settings: 'kern' !important;
+		-webkit-font-smoothing: antialiased;
+		letter-spacing: normal;
+	}
+
+}
+
+/* ── Arabic: letter-spacing breaks the joins between Arabic letters, and
+   uppercase/tracking utilities have no meaning there. ── */
+html[lang="ar"] * {
+	letter-spacing: 0 !important;
+}
+
+/* ── Shared entrance animation — used via inline style={{ animation: "fadeUp ..." }}
+   in the hero. ── */
+@keyframes fadeUp {
+	from { opacity: 0; transform: translateY(20px); }
+	to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Landing hero carousel: line that fills while a slide is shown. ── */
+@keyframes heroProgress {
+	from { width: 0; }
+	to   { width: 100%; }
+}
+
+/* ── Reduced motion accessibility ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

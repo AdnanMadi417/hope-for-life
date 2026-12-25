@@ -1,0 +1,45 @@
+{
+  "name": "hope-for-life",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "i18next": "^26.3.4",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-i18next": "^17.0.8",
+    "react-icons": "^4.4.0",
+    "react-router-dom": "^6.30.4",
+    "react-scripts": "5.0.1",
+    "tailwindcss-rtl": "^0.9.0"
+  },
+  "scripts": {
+    "dev": "react-scripts start",
+    "start": "react-scripts start",
+    "build": "INLINE_RUNTIME_CHUNK=false react-scripts build",
+    "pretty": "prettier --write \"./src/**/*.{js,jsx,json}\""
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.8",
+    "postcss": "^8.4.16",
+    "prettier": "^2.8.3",
+    "prettier-plugin-tailwindcss": "^0.2.1",
+    "tailwindcss": "^3.1.8"
+  }
+}

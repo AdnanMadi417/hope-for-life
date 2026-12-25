@@ -25,4 +25,3 @@ npm run build    # finished site in build/
 ## Publishing
 
 `vercel.json` is ready for Vercel: import the project and deploy. No settings needed.
-# hope-for-life
