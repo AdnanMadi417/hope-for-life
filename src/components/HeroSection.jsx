@@ -71,11 +71,11 @@ const HeroSection = () => {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-black/90 via-black/60 to-transparent lg:h-40 lg:from-black/60 lg:via-transparent" />
 
       {/* ── Copy ── */}
-      <div className="relative z-10 mx-auto flex h-full max-w-6xl items-end px-6 pb-24 lg:items-center lg:pb-0">
+      <div className="relative z-10 mx-auto flex h-full max-w-6xl items-end px-6 pb-24 lg:items-center lg:pb-14">
         <div className="max-w-xl text-white" style={{ animation: "fadeUp 0.8s ease both" }}>
           <p className="text-sm font-semibold text-white/85 sm:text-base">{t("hero.tagline")}</p>
 
-          <h1 className="mt-3 font-display text-[2rem] font-bold leading-[1.1] tracking-tight sm:text-6xl">
+          <h1 className="mt-3 font-display text-[2rem] font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-[clamp(2.5rem,6.2vh,3.75rem)] lg:leading-[1.1]">
             {t("hero.title")}
           </h1>
 
