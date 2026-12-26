@@ -61,7 +61,7 @@ const Navbar = () => {
   const donateButton = (
     <Link
       to="/#help"
-      className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-full bg-accent-500 px-5 text-sm sm:px-6 font-semibold text-white transition-colors duration-150 hover:bg-accent-600"
+      className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-full bg-accent-500 px-5 text-sm max-[389px]:px-3 sm:px-6 font-semibold text-white transition-colors duration-150 hover:bg-accent-600"
     >
       {t("nav.donate")}
     </Link>
@@ -69,9 +69,9 @@ const Navbar = () => {
 
   return (
     <header className="sticky top-0 z-30 w-full border-b border-slate-100 bg-white">
-      <div className="mx-auto flex h-24 max-w-6xl items-center justify-between gap-6 px-6">
+      <div className="mx-auto flex h-24 max-w-6xl items-center justify-between gap-6 px-6 max-[389px]:gap-2 max-[389px]:px-4">
         <Link to="/" className="shrink-0" aria-label="Hope for Life">
-          <img src={logo} alt="Hope for Life" className="h-9 w-auto sm:h-11 object-contain" />
+          <img src={logo} alt="Hope for Life" className="h-9 w-auto max-[389px]:h-8 sm:h-11 object-contain" />
         </Link>
 
         {/* Desktop */}
@@ -83,7 +83,7 @@ const Navbar = () => {
           {donateButton}
         </nav>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 max-[389px]:gap-0 lg:hidden">
           {donateButton}
 
         {/* Mobile toggle */}

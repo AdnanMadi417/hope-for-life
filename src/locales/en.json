@@ -1,7 +1,7 @@
 {
   "nav": {
     "about": "Our story",
-    "donate": "Help us",
+    "donate": "Support",
     "language": "Language",
     "needs": "What we need"
   },
@@ -11,7 +11,7 @@
     "title": "We used to think about the future. Now we think about bread.",
     "subtitle_line1": "We lost our home and work in the war,",
     "subtitle_line2": "and our father needs treatment.",
-    "cta": "Help our family",
+    "cta": "Stand with our family",
     "quote": "We don't ask for luxury, only a chance to live with dignity.",
     "prev_slide": "Previous slide",
     "next_slide": "Next slide",
@@ -91,11 +91,11 @@
     "hope_body": [
       "We don't ask for luxury, only a chance to live with dignity.",
       "For us, that means food, water and a home. It means our father getting the treatment he deserves. And it means working again, so that we can rely on ourselves.",
-      "We can't get there alone. Your support would help us meet our family's basic needs, pay towards our father's care, and regain part of the life we lost."
+      "We can't get there alone. Your support would let us meet our family's basic needs, pay towards our father's care, and regain part of the life we lost."
     ],
-    "cta_desc": "From the bottom of our hearts, thank you to everyone who reads our story, everyone who shares it, and everyone who can help change our family's life for the better.",
+    "cta_desc": "From the bottom of our hearts, thank you to everyone who reads our story, everyone who shares it, and everyone who can be part of changing our family's life for the better.",
     "intro": "We had a home, work and small dreams. Now we go out in the morning to look for bread. This is our story, and we are still holding on to hope.",
-    "message_title": "To anyone who can help",
+    "message_title": "To anyone who would stand with us",
     "message_words": [
       "Hope",
       "Compassion",
@@ -103,24 +103,30 @@
       "Humanity"
     ],
     "message_body": [
-      "Behind every request for help is a family trying to hold on to the hope it has left. We are one of those families.",
+      "Behind every story like ours is a family holding on to the hope it has left, and above all to its dignity.",
       "We hope our story reaches kind hearts, charities and humanitarian organisations, and that we find people who will stand beside us.",
-      "Even a small act of help could ease our father's pain, meet one of our family's needs, or bring hope back to hearts worn out by war."
+      "Even a small act of support could ease our father's pain, meet one of our family's needs, or bring hope back to hearts worn out by war."
     ]
   },
   "donate": {
-    "title": "How to help",
-    "body": "Message our family in Gaza directly on WhatsApp or by email. We'll answer your questions and tell you how help can reach us.",
+    "title": "How to support us",
+    "body": "Message our family in Gaza directly on WhatsApp or by email. We'll answer your questions ourselves.",
     "whatsapp": "WhatsApp",
-    "message": "Hello, I read your family's story on Hope for Life and would like to help.",
+    "message": "Hello, I read your family's story on Hope for Life and would like to support you.",
     "safety": "These are our only contact details. Please don't send money to anyone else who claims to be collecting for us.",
     "qr_title": "Let's chat on WhatsApp!",
     "qr_hint": "Scan with your phone's camera to open the chat.",
-    "qr_alt": "QR code that opens a WhatsApp chat with our family"
+    "qr_alt": "QR code that opens a WhatsApp chat with our family",
+    "way_need": "Support one need",
+    "way_need_body": "Choose what you'd like to support: food and water, shelter, or our father's treatment. Message us and we'll tell you how your support can reach us.",
+    "way_connect": "Connect us",
+    "way_connect_body": "If you know a doctor, a charity or a chance to work, please introduce us.",
+    "way_share": "Share our story",
+    "way_share_body": "Send it to one person you think would care."
   },
   "meta": {
     "title": "Hope for Life | A family in Gaza holding on to hope",
-    "description": "A Palestinian family in Gaza lost its home and work in the war. Help with food, shelter and our father's treatment."
+    "description": "A Palestinian family in Gaza lost its home and work in the war. Stand with us for food, shelter and our father's treatment."
   },
   "notFound": {
     "body": "You may have mistyped the address, or the page may have moved.",

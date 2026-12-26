@@ -75,7 +75,7 @@ const HeroSection = () => {
         <div className="max-w-xl text-white" style={{ animation: "fadeUp 0.8s ease both" }}>
           <p className="text-sm font-semibold text-white/85 sm:text-base">{t("hero.tagline")}</p>
 
-          <h1 className="mt-3 font-display text-[2rem] font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-[clamp(2.5rem,6.2vh,3.75rem)] lg:leading-[1.1]">
+          <h1 className="mt-3 font-display text-[2rem] max-[389px]:text-[1.6rem] font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-[clamp(2.5rem,6.2vh,3.75rem)] lg:leading-[1.1]">
             {t("hero.title")}
           </h1>
 
@@ -122,7 +122,7 @@ const HeroSection = () => {
         <MdChevronRight className="h-6 w-6 rtl:rotate-180" />
       </button>
 
-      <p className="absolute bottom-3 left-1/2 z-20 w-[calc(100%-9.5rem)] -translate-x-1/2 text-balance text-center text-sm font-medium leading-5 text-white sm:bottom-4">
+      <p className="absolute bottom-3 left-1/2 z-20 w-[calc(100%-9.5rem)] -translate-x-1/2 text-balance text-center text-sm font-medium leading-5 text-white max-[359px]:text-xs sm:bottom-4">
         {t("hero.photo_caption")}
       </p>
 
